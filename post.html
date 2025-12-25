@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog Post | DevInsights</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>DevInsights</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="login.html">Login</a>
+  </nav>
+</header>
+
+<article class="post">
+  <h2 id="postTitle"></h2>
+  <p class="meta">Published on <span id="postDate"></span></p>
+  <p id="postContent"></p>
+</article>
+
+<section class="comments">
+  <h3>Comments</h3>
+  <textarea id="commentInput" placeholder="Write a comment..."></textarea>
+  <button onclick="addComment()">Post Comment</button>
+  <ul id="commentList"></ul>
+</section>
+
+
+<footer>
+  <p>© 2025 DevInsights</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
